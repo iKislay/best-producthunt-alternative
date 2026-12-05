@@ -93,6 +93,7 @@ Sites where you launch a product, get listed, collect votes or earn a badge.
 - **[StartupBase](https://startupbase.io)**: daily launches at 12:00 am Pacific, plus a pay what you want ranking called Outrank.
 - **[MicroLaunch](https://microlaunch.net)**: monthly leaderboard for micro SaaS and small tools.
 - **[PeerPush](https://peerpush.com)**: product discovery with daily, weekly and monthly top lists, built around visibility to AI assistants.
+- **[RadarMakers](https://radarmakers.com)**: free launch directory for indie makers and small teams. Submissions are reviewed by hand and each product gets a public page with ratings and comments.
 - **[Semi Launch](https://semilaunch.com)**: weekly launchpad where makers submit apps and unusual projects for votes and visibility.
 - **[BuildBoard](https://altern.ai/buildboard)**: a launch board for anything you build.
 - **[Nick Launches](https://nicklaunches.com)**: showcase a new product to other builders and earn a backlink.
