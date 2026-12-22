@@ -135,6 +135,7 @@ Permanent pages that rank for "alternatives to" searches.
 - **[Altern](https://altern.ai)**: AI tools directory with free submissions.
 - **[Futurepedia](https://www.futurepedia.io)**: large AI tools directory updated daily.
 - **[AI Directory](https://aidirectory.website)**: free catalog of new AI tools.
+- **[Tool Index](https://toolindex.net)**: curated directory of AI tools, SaaS and developer software; free with a link back, or paid.
 - **[Submit AI Tools](https://submitaitools.org)**: discover, compare and list AI tools for free.
 - **[Best of AI](https://bestofai.io)**: handpicked AI tools by profession and category.
 - **[Launch Llama](https://launchllama.co)**: AI tools directory with a founder newsletter.
