@@ -97,6 +97,7 @@ Sites where you launch a product, get listed, collect votes or earn a badge.
 - **[BuildBoard](https://altern.ai/buildboard)**: a launch board for anything you build.
 - **[Nick Launches](https://nicklaunches.com)**: showcase a new product to other builders and earn a backlink.
 - **[Betapage](https://betapage.co)**: older daily startup listings that are still indexed.
+- **[CodeTrendy](https://codetrendy.com)**: directory of new startups, dev tools and online products. The free listing needs a badge on your homepage and waits at least 30 days, and paid listings start at $21 one time.
 
 ## Pre launch and beta platforms
 
