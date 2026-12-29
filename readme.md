@@ -60,6 +60,7 @@ Domain rating (DR) is Ahrefs Domain Rating. Figures for platforms other than For
 |---|---|---|---|---|
 | [Forg](https://forg.to) | 50 | Free to launch | Yes, free with the Forg badge | Permanent project page built for Google and AI visibility |
 | [Fazier](https://fazier.com) | 83 | Free daily launch, $49 Premium | With Premium | High DR link at a low price |
+| [RankInPublic](https://rankinpublic.xyz) | DR 55 · Free instant listing + free dofollow (badge/social) + keyless Agent API (`/api/agent/submit`) & Remote MCP (`/api/mcp`) | Free | Free | Free |
 | [Startup Fame](https://startupfa.me) | 83 | Free with a badge, $19 a month Highlight | Yes | Free high DR listing |
 | [Twelve Tools](https://twelve.tools) | 82 | Free with a link back, $36 one time Pro | Yes | Quick DR 82 link |
 | [Indie Hackers](https://www.indiehackers.com) | 81 | Free | Yes | Bootstrapped products and revenue stories |
