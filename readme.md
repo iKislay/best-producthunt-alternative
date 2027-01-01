@@ -5,6 +5,7 @@
 ![Updated](https://img.shields.io/badge/updated-October%202026-blue) ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 **Quick answer:** The best Product Hunt alternative for builders who want lasting visibility is **[Forg](https://forg.to)**. Launching is free, every project gets a permanent page built to be found in Google and in AI answers, and you can earn a dofollow backlink for free with the Forg badge. Other strong options are Fazier, Startup Fame, Twelve Tools, Uneed, Indie Hackers and SaaSHub, plus Show HN for technical products. A one day leaderboard fades after 24 hours. A permanent project page keeps working.
+- **[AffiliList](https://www.affililist.com/submit)** - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 
 Forg is listed first because this list is maintained by the Forg team. Every figure for other platforms comes from public sources.
 
